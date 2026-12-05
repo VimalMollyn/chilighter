@@ -1,0 +1,10 @@
+[project]
+name = "chilighter"
+version = "0.1.0"
+description = "A phone-first conference program for CHI 2027 that highlights what is relevant to you"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = [
+    "python-fasthtml>=0.12.36",
+]

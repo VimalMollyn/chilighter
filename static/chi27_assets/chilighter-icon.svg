@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>CHIlighter</title>
+  <defs>
+    <linearGradient id="body" x1="0" y1="-86" x2="0" y2="86" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff6485"/>
+      <stop offset="0.4" stop-color="#ff375f"/>
+      <stop offset="1" stop-color="#e2224c"/>
+    </linearGradient>
+    <linearGradient id="neck" x1="0" y1="-86" x2="0" y2="86" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c91f47"/>
+      <stop offset="1" stop-color="#a51236"/>
+    </linearGradient>
+    <linearGradient id="nib" x1="0" y1="-40" x2="0" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff4a6e"/>
+      <stop offset="1" stop-color="#f02a55"/>
+    </linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="16"/></filter>
+  </defs>
+  <rect width="1024" height="1024" fill="#fff"/>
+  <g>
+    <rect x="112" y="112" width="182" height="100" rx="18" fill="#ebedf0"/>
+    <rect x="318" y="112" width="182" height="100" rx="18" fill="#ff9f0a"/>
+    <rect x="524" y="112" width="182" height="100" rx="18" fill="#ffe08a"/>
+    <rect x="730" y="112" width="182" height="100" rx="18" fill="#ebedf0"/>
+    <rect x="112" y="236" width="182" height="100" rx="18" fill="#ebedf0"/>
+    <rect x="318" y="236" width="182" height="100" rx="18" fill="#ff375f"/>
+    <rect x="524" y="236" width="182" height="100" rx="18" fill="#ebedf0"/>
+    <rect x="730" y="236" width="182" height="100" rx="18" fill="#ebedf0"/>
+    <rect x="112" y="400" width="182" height="100" rx="18" fill="#ffe08a"/>
+    <rect x="318" y="400" width="182" height="100" rx="18" fill="#ebedf0"/>
+    <rect x="524" y="400" width="182" height="100" rx="18" fill="#ebedf0"/>
+    <rect x="730" y="400" width="182" height="100" rx="18" fill="#ebedf0"/>
+    <rect x="112" y="524" width="182" height="100" rx="18" fill="#ebedf0"/>
+    <rect x="318" y="524" width="182" height="100" rx="18" fill="#ebedf0"/>
+    <rect x="524" y="524" width="182" height="100" rx="18" fill="#ebedf0"/>
+    <rect x="730" y="524" width="182" height="100" rx="18" fill="#ff375f"/>
+    <rect x="112" y="688" width="182" height="100" rx="18" fill="#ff375f"/>
+    <rect x="318" y="688" width="182" height="100" rx="18" fill="#ff375f"/>
+    <rect x="524" y="688" width="182" height="100" rx="18" fill="#ebedf0"/>
+    <rect x="730" y="688" width="182" height="100" rx="18" fill="#ebedf0"/>
+    <rect x="112" y="812" width="182" height="100" rx="18" fill="#ebedf0"/>
+    <rect x="318" y="812" width="182" height="100" rx="18" fill="#ebedf0"/>
+    <rect x="524" y="812" width="182" height="100" rx="18" fill="#ff9f0a"/>
+    <rect x="730" y="812" width="182" height="100" rx="18" fill="#ff375f"/>
+  </g>
+  <g transform="translate(16,26)">
+    <path d="M4,40 L0,34 L30,-40 L78,-40 L78,-50 L178,-86 L660,-86 A40,40 0 0 1 700,-46 L700,46 A40,40 0 0 1 660,86 L178,86 L78,50 L78,40 Z" transform="translate(324,664) rotate(-45)" fill="#3a0a16" opacity="0.30" filter="url(#soft)"/>
+  </g>
+  <g transform="translate(324,664) rotate(-45)">
+    <path d="M78,-40 L30,-40 L0,34 L4,40 L78,40 Z" fill="url(#nib)" stroke="url(#nib)" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M78,-50 L178,-86 L178,86 L78,50 Z" fill="url(#neck)" stroke="url(#neck)" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M178,-86 L660,-86 A40,40 0 0 1 700,-46 L700,46 A40,40 0 0 1 660,86 L178,86 Z" fill="url(#body)"/>
+    <path d="M580,-86 L660,-86 A40,40 0 0 1 700,-46 L700,46 A40,40 0 0 1 660,86 L580,86 Z" fill="#000" opacity="0.13"/>
+    <rect x="178" y="-86" width="14" height="172" fill="#000" opacity="0.13"/>
+    <rect x="222" y="-64" width="322" height="20" rx="10" fill="#fff" opacity="0.34"/>
+  </g>
+</svg>

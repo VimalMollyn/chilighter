@@ -1,0 +1,187 @@
+; The CHI keyword list, as used by the CHI 2027 prototype's topic picker (apps/chi27.py).
+;
+; "# Area" starts a group. Every other line is one topic:
+;     Name | search terms taken from the name | the list's own sample terms
+; Terms are separated by ";". A paper matches a topic if any of its terms is in
+; the paper's title (a strong match), in its session's name, or as an exact
+; phrase in its abstract (weak matches). A term written with a leading "^" is an
+; everyday word that turns up in abstracts about anything ("play a role",
+; "drawing on interviews"): it only counts in titles and session names.
+; The middle column was added by hand, because the sample terms often leave out
+; the topic's own word (the samples for Haptics do not include "haptics").
+; Lines starting with ";" are comments.
+;
+; From the list's "Users" section, "General / No Specific User Group" is left
+; out (it is not an interest), and so are the "Primary Contribution" and
+; "Methods" sections: they say what kind of paper it is, have no sample terms,
+; and their names ("Interview", "Lab Study") occur in most abstracts.
+
+# Accessibility
+Assistive Technology (general) | assistive technology; accessibility | aac; web accessibility; accessibility auditing; social accessibility; inclusive technology; web content accessibility guidelines wcag
+Auditory (Deaf / HoH / Sign Language) | deaf; hard of hearing; sign language; captioning | sign language generation; deaf culture; asl; deaf education; deaf-accented speech
+Cognitive & Neurodivergent | neurodivergent; neurodiversity; cognitive disability | autism; adhd; dyslexia; aphasia; mild cognitive impairment; stuttering
+Mixed-ability | mixed-ability; disability | ability-based design; disability justice; mixed-ability collaboration; ableism; disability representation
+Motor & Physical | motor impairment; physical disability; rehabilitation | exoskeleton; ^stroke; upper-limb rehabilitation; wheelchair; posture correction; mirror therapy
+Visual (Blind / Low Vision) | ^blind; low vision; visually impaired; visual impairment | screen readers; image captioning; remote sighted assistance; video accessibility; white cane; audio description
+
+# AI & Machine Learning
+AI Agents | ai agents; agentic ai; llm agents | multi-agent systems; human-agent interaction; embodied ai
+AI Ethics & Responsible AI | ai ethics; responsible ai | explainable ai; algorithmic fairness; ai governance; ai safety; value alignment; ai auditing
+Conversational Interfaces | conversational interfaces; conversational ai; voice assistants | chatbots; conversational agents; ai companions; intelligent virtual agents; proactive agent; social ai
+Generative AI | generative ai; genai | image generation; video generation; procedural content generation; deepfake videos; midjourney
+Human-AI Collaboration | human-ai collaboration; human-ai interaction | human-ai teaming; human-ai decision-making; ai-assisted writing; human-in-the-loop workflows; ai-mediated communication; human-ai co-creation
+Large Language Models | large language models; llm | prompt engineering; chatgpt; chain of thought; llm evaluation; multilingual llms; vision language model
+ML Methods & Foundations | machine learning | reinforcement learning; natural language processing; computer vision; deep learning; federated learning; topic modeling
+
+# Computational Interaction
+Computational Models of Interaction | computational interaction; computational models | user modeling; computational rationality; biomechanical models; psychophysics; behavior modeling
+ML for Interaction | activity recognition | human activity recognition; gait recognition; intent detection; optical character recognition
+Optimization-based UI & Adaptive Interfaces | adaptive interfaces; adaptive user interfaces; interface optimization | personalization; customization; layout optimization; ui task automation; context-aware support
+Sensing & Signal Processing | sensing; signal processing | acoustic sensing; imu; mmwave; physiological sensing; motion capture; capacitive touch sensing
+
+# Creativity & Creative Practice
+Co-creativity & Creative AI | co-creativity; creativity support; creative ai | creativity support tools; co-creation; authorship; divergent thinking; creative ownership; content creators
+Craft & Textiles | ^craft; textiles | e-textiles; knitting; weaving; embroidery; origami; fashion design
+Culture, Heritage & Museums | cultural heritage; museums; heritage | digital cultural heritage; museum education; indigenous knowledge; digital preservation; interactive exhibitions; digital legacy
+Live Performance | live performance; performing arts | ^dance; theater; actor training; concerts
+Maker Culture & DIY | maker culture; diy; ^makers | makerspaces; informal repair practices; unmaking; patchworking
+Music & Sound | music; ^sound | spatial audio; digital musical instruments; sound design; music therapy; songwriting; sound synthesis
+Photo, Video & Film | filmmaking; video production | photography; video editing; cinematography; youtube; short-form videos; ^subtitle
+Visual Art & Image-making | visual art; artists; illustration; painting | ai art; ^drawing; animation; digital comics; style transfer; ^sketch
+Writing & Storytelling | storytelling; writing | creative writing; interactive storytelling; screenwriting; writing assistants; science fiction; metaphor
+
+# Critical, Civic & Sustainable Computing
+Civic Tech & Public Sector | civic tech; civic technology; public sector; civic participation; government | citizen science; public administration; urban informatics; fintech; mobile money; citizens assemblies
+Climate & Carbon | ^climate; carbon | climate change; air pollution; climate anxiety; environmental data; ^weather; data centers
+Critical AI / Critical Computational Interaction | critical ai; critical computing | reflective ai
+Culture, Pluralistic & Diversity | cross-cultural; cultural diversity; pluralism; pluriverse | reflective hci; cultural adaptation; epistemic pluralism; cultural acceptance
+Decolonialism, Activism & Social Movements | decolonial; decolonization; activism; social movements; social justice | digital activism; online social movements; data justice; afrofuturism; data feminism; indigenous data sovereignty
+HCI4D / Global South | hci4d; global south; low-resource | ictd; developing countries; rural computing; southeast asia; latin america
+More-than-Human | more-than-human; animals; pets; posthuman | animal-computer interaction; animal welfare; zoo; pet loss; parrot-human communication
+Nature | ^nature; outdoors; plants; farming | agriculture; wildlife conservation; foraging; urban nature; plant-computer interaction; ^garden
+Policy & Labor | ^policy; governance; labor | ^regulation; accountability; tech policy; ^law; labor union; data ethics
+Sustainable HCI | sustainable hci; sustainability | eco-feedback; energy management; waste management; pro-environmental behavior; sustainable food systems
+
+# Design
+Design Frameworks | design frameworks; ^design process | ^design space; design method; design thinking; ^user experience; design patterns; ^design guidelines
+Embodied Design | embodied design; embodiment; embodied interaction | soma design; somaesthetics; biodesign; olfactory interfaces; motion design
+Inclusive, Caring & Ethical Design | inclusive design; ethical design; ^care | digital inclusion; cultural sensitivity; ethics of care; social inclusion
+Theoretical Foundations | hci theory; ^theory | theory building; sociotechnical systems; open-science; human factors; philosophy; dual-process theory
+Value-Driven Design | values in design; value-driven design | value sensitive design; design justice; trauma-informed design; design ethics; legal design
+
+# Education & Learning
+AI in Education | ai in education; ai tutor | ai literacy; educational chatbots; pedagogical agent; student-ai interaction; course-specific ai tutors
+Higher Education | higher education | computer science education; medical education; stem education; ^college students; large-enrollment courses; women in stem
+K-12 & School Settings | k-12; classroom; teachers | mathematics education; teacher professional development; classroom learning; homeschooling; pedagogy; elementary education
+Learning Tools & Tutors | learning tools; tutoring systems; educational technology; language learning | adaptive learning; personalized learning; adaptive tutoring systems; multimedia learning; computer-supported collaborative learning cscl; language acquisition
+Pre-Kindergarten | preschool; early childhood; young children | play-based learning; emergent literacy; early numeracy; school readiness; early childhood development; language development
+Self-directed & Informal Learning | informal learning; self-directed learning | metacognition; peer learning; mentorship; online learning; self-regulated learning; experiential learning
+
+# Extended Reality (XR)
+Avatars & Embodiment | avatars; embodiment | ^presence; virtual body; self-avatar; avatar-mediated interaction; character animation; self-presentation
+Immersive Learning & Training | immersive learning; immersive training; vr training | immersive analytics; 360-degree video; vr locomotion; educational simulation authoring; immersive video
+Social VR & Multi-user XR | social vr; multi-user | social presence; vrchat; collaborative vr; virtual influencers; bystander-vr user interaction; ar collaboration
+VR / AR / MR / XR Systems | virtual reality; augmented reality; mixed reality; extended reality; vr; ar; xr | digital twin; diminished reality; projector camera system; ar glasses; handheld ar; 360 panorama
+XR Interaction Techniques | xr interaction; 3d interaction; vr interaction | gestural interaction; 3d manipulation; bare-hand interaction; raycasting; bimanual interaction; proxemics
+
+# Games, Play & Sports
+Esports & Competitive Play | esports; competitive gaming | spectator; sports broadcasting; team formation; co-watching; rivalry
+Exergames & Movement Games | exergames; movement games | rehabilitation games; indoor cycling; eudaimonic gameplay; transformational games
+Game Design | game design | game development; game difficulty; indie game development; quest design; ^mods
+Multiplayer & Social Games | multiplayer; social games | moba; league of legends; location-based game; online games; roblox
+Play & Playful Interaction | ^play; playful | social play; improvisation; bodily play; humor; interactive dance; family co-play
+Serious & Educational Games | serious games; educational games | gamification; game-based learning; game-based assessment; edularp
+Sports | sports; athletes | sport training; ^running; rock climbing; athletics; skiing
+Tabletop & Boardgames | tabletop; board games; boardgames | card game; ttrpg; party games; interactive cards
+Video Games & Player Experience | video games; player experience; ^games; gaming | game analytics; games user research; gaming culture; accessible gaming; video game preservation
+
+# Health & Wellbeing
+Affective Computing & Emotion | affective computing; emotion | emotion regulation; emotion recognition; empathy; physiological signals; stress detection; mood tracking
+Aging & Dementia | aging; ageing; dementia; older adults | caregiving; intergenerational relationships; end-of-life; gerontechnology; reminiscence technology; ageism
+Chronic Illness & Clinical Health | chronic illness; ^clinical; patients | cancer; palliative care; patient-provider communication; medication management; health equity; diagnosis
+Gastronomy | food; cooking; eating | human-food interaction; culinary culture; food texture; child-food interaction
+Health Behavior Change | behavior change; behaviour change | persuasive technology; nudge; goal setting; self-regulation; digital interventions; self-determination theory
+Healthcare & Caregiving Support | healthcare; clinicians; caregiving | clinical decision support system; telemedicine; electronic health records; care coordination; clinical workflows
+Mental Health | mental health; therapy | depression; psychotherapy; cognitive behavioral therapy; loneliness; eating disorders; ptsd
+Personal Health Tracking | health tracking; self-tracking | personal informatics; lifelogging; digital biomarkers; screen time; physiological computing
+Reproductive & Women's Health | reproductive health; women's health | menstruation; pregnancy; menopause; abortion; contraception; sexual health
+Wellbeing & Self-care | wellbeing; well-being; self-care | mindfulness; meditation; social support; spirituality; digital wellbeing; technology overuse
+
+# Information Seeking & Search
+Exploratory Search & Browsing | exploratory search; browsing | ^navigation; visual search; web browsing; help-seeking; guided exploration
+Information Behavior & Sensemaking | information behavior; sensemaking | information seeking; information foraging; health information seeking; news consumption; information needs
+Question Answering & RAG | question answering; rag; retrieval-augmented generation | conversational search; visual question answering; natural language interfaces; question generation; semantic memory
+Recommender Systems | recommender systems; ^recommendation | personalized media; food recommendations; bookmarking
+Search Interfaces & Retrieval | search interfaces; web search | information retrieval; ^ranking; search engines; keyword extraction
+
+# Input & Interaction Modalities
+Brain-Computer Interfaces | brain-computer interfaces; bci | eeg; electromyography; fnirs; neurofeedback; myoelectric control
+Gaze & Eye Tracking Input | gaze; eye tracking | gaze redirection; smooth pursuit; ^dwell; attention capture; eye-head coordination
+Gesture & Mid-air Input | gesture; mid-air | hand tracking; gesture elicitation; co-speech gestures; hand pose estimation; microgesture; nonverbal cues
+Graphical User Interfaces | graphical user interfaces; gui; ^user interface | direct manipulation; window management; menu design; ui toolkits; tooltip
+Pointing & Selection | ^pointing; target selection | fitts law; moving target selection; selection techniques; multi-selection
+Text Entry | text entry; typing; keyboard | predictive text; eyes-free text entry; text editor; typing strategies; spell-checking tools
+Touch & Pen Input | touch input; pen input; touchscreen | stylus; soft keyboards; ten-finger typing; scrolling; surface-independent input
+Voice & Speech Input | ^voice; speech | smart speaker; silent speech; automatic speech recognition; voice cloning; dictation; speech prosody
+
+# Physical Interfaces & Devices
+Advanced Computing Technologies | quantum computing | quantum; super computer
+Fabrication | fabrication; digital fabrication | 3d printing; cad; printed electronics; metamaterial; 4d printing; biodegradable material
+Haptics | haptics; haptic feedback; tactile | electrical muscle stimulation; vibrotactile; force-feedback; mid-air haptics; thermal haptics; haptic illusions
+IoT & Smart Environments | iot; internet of things; smart environments | smart homes; ubiquitous computing; smart buildings; connected home; smart grid
+Mobile & Smartphones | ^mobile; smartphone | mobile apps; mobile health; foldable phones; android; app usage
+Multimodal Interaction | multimodal interaction; multimodal; multisensory | crossmodal interaction; multisensory feedback; olfactory; multimodal fusion; sensory modality
+Public Displays | public displays; ^displays | ambient displays; peripheral displays; mid-air display; pneumatic display; multi-display environment
+Shape-changing & Soft Interfaces | shape-changing; shape changing interfaces; soft interfaces | soft robotics; inflatables; shape perception; knitted soft robotics; reconfiguration
+Tangible Interfaces | tangible interfaces; tangible | physical computing; tangible learning; malleable user interface; battery-free interaction; handheld tools
+Wearables & Earables | wearables; earables; wearable devices | smartwatch; smart clothing; fitness trackers; smart ring; earphones; medical devices
+
+# Privacy, Security & Trust
+Cybercrime & Blockchain | cybercrime; blockchain; scams | cryptocurrency; phishing; online fraud; romance scams; digital identity; anti-money laundering
+Privacy | privacy | self-disclosure; differential privacy; data protection; anonymity; contextual integrity theory; gdpr
+Security | security; cybersecurity; usable security | authentication; password management; passkey; behavioral biometrics; security operations center; security awareness
+Surveillance & Dark Patterns | surveillance; dark patterns; deceptive design | manipulative design; surveillance capitalism; creepy technology; surveillance as care
+Trust | trust | trust calibration; trust in automation; trust repair; trustworthiness; verifiability; mistrust
+
+# Robots
+Drones & Aerial Robots | drones; aerial robots; uav | human drone interaction
+Human-Robot Interaction | human-robot interaction; robots; hri | social robots; teleoperation; anthropomorphism; assistive robots; companion robots; swarm robotics
+Vehicles, Driving & Navigation | vehicles; ^driving; automotive | autonomous vehicles; driving simulator; pedestrian interaction; ride-hailing; air traffic control; driver distraction
+
+# Social Computing & Online Communities
+Computer-Mediated Communication | computer-mediated communication; cmc | instant messaging; videoconferencing; telepresence; long-distance relationships; digital intimacy
+Content Moderation | content moderation; ^moderation | platform governance; volunteer moderation; algorithmic curation; deliberation; community governance
+Crisis & Disaster Informatics | crisis informatics; disaster; crisis | disaster response; emergency alerts; situational awareness; pandemic response; trauma-informed computing; incident response
+Misinformation & Disinformation | misinformation; disinformation | fact-checking; fake news; deepfake detection; media literacy; propaganda; journalism
+Online Communities & Social Relationships | online communities; social relationships | reddit; online health communities; peer support; online dating; fandom; parasocial relationships
+Online Safety & Harassment | online safety; harassment; online harm | cyberbullying; hate speech; intimate partner violence; technology-facilitated abuse; child safety; bystander intervention
+Social Media | social media | tiktok; live streaming; whatsapp; decentralized social media; user-generated content; sharenting
+
+# Visualization & Data
+Specific Visualization Techniques | visualization techniques | uncertainty visualization; data physicalization; network visualization; geospatial data; time-series; immersive visualization
+Storytelling with Visualizations | data storytelling; visual storytelling | narrative visualization; data journalism; infographics; scrollytelling; data comics; data videos
+Visual Analytics | visual analytics | exploratory data analysis; interactive visualization; sensemaking; situated analytics; progressive visualization; human-in-the-loop analytics
+Visualization Design | visualization design; visualization; charts | dashboards; visual encoding; colormap design; visualization authoring; responsive visualization; chart design
+Visualization Perception | visualization perception | graphical perception; visualization literacy; data literacy; visual attention; gestalt principles; color perception
+Visualization Theory and Methodology | visualization theory | information visualization; visualization evaluation; grammar of graphics; critical visualization; design space analysis; human-data interaction
+
+# Workplace, Productivity & Future of Work
+Crowd Work & Platform Labor | crowd work; crowdsourcing; platform labor; gig work | gig economy; data labeling; peer production; freelance platform; human infrastructure
+Hidden & Invisible Labor | invisible labor; hidden labor | care work; invisible work; division of labor; worker exploitation; moneywork
+Knowledge Work & Sensemaking | knowledge work; knowledge workers | decision support; ideation; knowledge sharing; data science; attention management; note-taking
+Programming & Developer Tools | programming; developer tools; software development; software engineering | vibe coding; ai code assistants; end-user programming; code review; computational notebook; live programming
+Workplace & Remote Work | workplace; remote work; future of work | hybrid work; meetings; computer-supported cooperative work; work-life balance; workplace monitoring; entrepreneurship
+
+# User groups
+Children / Parents | children; parents; ^families | child-computer interaction; parenting; family communication; parental mediation; new parents; kinship
+Communities in Unequally Resourced Contexts | low-resource; underserved communities | low-income; poverty; homelessness; lmic
+Individuals with Disabilities | people with disabilities; disabled people; disabilities | neurodivergent individuals; mobility impairment; physical disabilities; print disability; disabled workers
+Knowledge Workers | knowledge workers | software developers; data scientists; ^designers; ^managers; analysts
+Labor / Data Workers | data workers; platform workers | crowdworkers; gig workers
+Older Adults | older adults; aging | elderly; senior citizen; retiree
+Patients / Healthcare Providers | patients; healthcare providers; clinicians | nurses; therapists; caregivers; pharmacists; chronic illness patients
+Physical Workers | manual workers; frontline workers; blue-collar | construction workers; factory workers; warehouse workers; mechanics; agricultural workers
+Racialized and Culturally Minoritized Communities | minoritized communities; ^race; racial | immigrant; refugees; indigenous; marginalized communities; caste; diaspora
+Students / Educators | ^students; educators | ^university students; teachers; ^graduate students; faculty; tutors
+Teens | teens; teenagers; youth | adolescents; ^young adults; girls; ^minors; peer culture
+Underrepresented Identity/Sexuality | ^gender; sexuality | transgender; lgbtqia; queer; women; non-binary
