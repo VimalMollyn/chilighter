@@ -67,6 +67,41 @@ The program itself is not part of this repository. The app reads it from
 - `apps/chi27_topics.txt` is the CHI keyword list for a topic picker, which is
   switched off at present (`_TOPICS_ON` in `apps/chi27.py`).
 
+## iOS app
+
+`ios/` holds the same program as a native app (SwiftUI, iOS 17 and later,
+iPhone and iPad). It has the website's screens and rules, but no server
+behind it: the program comes with the app, so every screen opens at once and
+works without a connection. Only looking yourself up on OpenAlex and opening a
+paper's PDF use the network.
+
+You need Xcode 26 and, to change the project's settings,
+[XcodeGen](https://github.com/yonaskolb/XcodeGen).
+
+```sh
+uv run python scripts/build_ios_data.py   # the program, as files the app bundles (ios/Data/)
+open ios/CHIlighter.xcodeproj             # then run the CHIlighter scheme
+```
+
+- `scripts/build_ios_data.py` runs `apps/chi27.py` and writes out what the
+  website works out when it starts: the days, each talk's time, the week's
+  timetable, authors, affiliations, floors, and the index scores are made
+  from. Run it again whenever the program data changes. `ios/Data/` is not
+  part of this repository, for the same reason `data/` is not.
+- `ios/project.yml` describes the Xcode project; after changing it, run
+  `xcodegen generate` in `ios/`. Files added under `ios/CHIlighter/` are part
+  of the build without that.
+- `ios/CHIlighter/Core` reads the program and keeps what is personal (stars,
+  keywords, scores) on the device; `Shared` has what several screens use (a
+  paper's card, the bars); `Features` has a folder per screen. Scores are made
+  on the device by a port of the website's own script, and
+  `ios/CHIlighterTests` checks that the two agree.
+- To open a screen directly, for a picture or a test, there are launch
+  arguments: see `ios/CHIlighter/App/DebugLaunch.swift`.
+- Tests run from Xcode (Product > Test) or with `xcodebuild test`:
+  `ios/CHIlighterTests` holds the unit tests, `ios/CHIlighterUITests` a
+  slower one that taps through the app in the simulator.
+
 ## Licence
 
 The code is under the [MIT License](LICENSE).

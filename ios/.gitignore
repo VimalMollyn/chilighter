@@ -1,0 +1,7 @@
+# The program data the app bundles (made by scripts/build_ios_data.py; see README.md)
+Data/
+# Xcode
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
